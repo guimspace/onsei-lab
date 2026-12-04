@@ -1,0 +1,338 @@
+{
+  "schema_version": 3,
+  "topic": "Ordering food and drinks at a cafe",
+  "translation_language": "en-US",
+  "turns": [
+    {
+      "id": 1,
+      "role": "person1",
+      "speaker": "Sato",
+      "text": "いらっしゃいませ。ご注文はお決まりですか。",
+      "translation": "Welcome. Are you ready to order?",
+      "segments": [
+        {
+          "surface": "いらっしゃいませ。"
+        },
+        {
+          "surface": "ご"
+        },
+        {
+          "surface": "注文",
+          "reading": "ちゅうもん"
+        },
+        {
+          "surface": "はお"
+        },
+        {
+          "surface": "決",
+          "reading": "き"
+        },
+        {
+          "surface": "まりですか。"
+        }
+      ],
+      "accepted_variants": [
+        "いらっしゃいませ。ごちゅうもんはお決まりですか。",
+        "いらっしゃいませ。ご注文はおきまりですか。",
+        "いらっしゃいませ。ご注文はお決まりでしょうか。"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "person2",
+      "speaker": "Tanaka",
+      "text": "こんにちは。このカフェのおすすめは何ですか。",
+      "translation": "Hello. What do you recommend at this cafe?",
+      "segments": [
+        {
+          "surface": "こんにちは。このカフェのおすすめは"
+        },
+        {
+          "surface": "何",
+          "reading": "なん"
+        },
+        {
+          "surface": "ですか。"
+        }
+      ],
+      "accepted_variants": [
+        "こんにちは。このカフェのお勧めは何ですか。",
+        "こんにちは。このカフェのおすすめはなんですか。",
+        "今日は。このカフェのおすすめは何ですか。"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "person1",
+      "speaker": "Sato",
+      "text": "チーズケーキとアイスコーヒーが人気ですよ。",
+      "translation": "The cheesecake and iced coffee are popular.",
+      "segments": [
+        {
+          "surface": "チーズケーキとアイスコーヒーが"
+        },
+        {
+          "surface": "人気",
+          "reading": "にんき"
+        },
+        {
+          "surface": "ですよ。"
+        }
+      ],
+      "accepted_variants": [
+        "チーズケーキとアイスコーヒーがにんきですよ。",
+        "チーズケーキとアイスコーヒーが人気です。"
+      ]
+    },
+    {
+      "id": 4,
+      "role": "person2",
+      "speaker": "Tanaka",
+      "text": "いいですね。では、チーズケーキを一つお願いします。",
+      "translation": "Sounds good. Then, one cheesecake, please.",
+      "segments": [
+        {
+          "surface": "いいですね。では、チーズケーキを"
+        },
+        {
+          "surface": "一",
+          "reading": "ひと"
+        },
+        {
+          "surface": "つお"
+        },
+        {
+          "surface": "願",
+          "reading": "ねが"
+        },
+        {
+          "surface": "いします。"
+        }
+      ],
+      "accepted_variants": [
+        "いいですね。では、チーズケーキをひとつお願いします。",
+        "いいですね。では、チーズケーキを一つおねがいします。",
+        "良いですね。では、チーズケーキを一つお願いします。"
+      ]
+    },
+    {
+      "id": 5,
+      "role": "person1",
+      "speaker": "Sato",
+      "text": "かしこまりました。お飲み物はいかがですか。",
+      "translation": "Certainly. Would you like anything to drink?",
+      "segments": [
+        {
+          "surface": "かしこまりました。お"
+        },
+        {
+          "surface": "飲",
+          "reading": "の"
+        },
+        {
+          "surface": "み"
+        },
+        {
+          "surface": "物",
+          "reading": "もの"
+        },
+        {
+          "surface": "はいかがですか。"
+        }
+      ],
+      "accepted_variants": [
+        "かしこまりました。おのみものはいかがですか。",
+        "かしこまりました。お飲み物はいかがでしょう。",
+        "畏まりました。お飲み物はいかがですか。"
+      ]
+    },
+    {
+      "id": 6,
+      "role": "person2",
+      "speaker": "Tanaka",
+      "text": "アイスコーヒーを二つと、ホットティーを一つください。",
+      "translation": "Two iced coffees and one hot tea, please.",
+      "segments": [
+        {
+          "surface": "アイスコーヒーを"
+        },
+        {
+          "surface": "二",
+          "reading": "ふた"
+        },
+        {
+          "surface": "つと、ホットティーを"
+        },
+        {
+          "surface": "一",
+          "reading": "ひと"
+        },
+        {
+          "surface": "つください。"
+        }
+      ],
+      "accepted_variants": [
+        "アイスコーヒーをふたつと、ホットティーをひとつください。",
+        "アイスコーヒーを二つとホットティーを一つください。",
+        "アイスコーヒーを2つと、ホットティーを1つください。"
+      ]
+    },
+    {
+      "id": 7,
+      "role": "person1",
+      "speaker": "Sato",
+      "text": "店内で召し上がりますか、お持ち帰りですか。",
+      "translation": "Will you dine in, or is it to go?",
+      "segments": [
+        {
+          "surface": "店内",
+          "reading": "てんない"
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "召",
+          "reading": "め"
+        },
+        {
+          "surface": "し"
+        },
+        {
+          "surface": "上",
+          "reading": "あ"
+        },
+        {
+          "surface": "がりますか、お"
+        },
+        {
+          "surface": "持",
+          "reading": "も"
+        },
+        {
+          "surface": "ち"
+        },
+        {
+          "surface": "帰",
+          "reading": "かえ"
+        },
+        {
+          "surface": "りですか。"
+        }
+      ],
+      "accepted_variants": [
+        "てんないで召し上がりますか、お持ち帰りですか。",
+        "店内でめしあがりますか、おもちかえりですか。",
+        "店内で召し上がりますか、お持ちかえりですか。"
+      ]
+    },
+    {
+      "id": 8,
+      "role": "person2",
+      "speaker": "Tanaka",
+      "text": "店内でお願いします。全部でいくらですか。",
+      "translation": "For here, please. How much is it in total?",
+      "segments": [
+        {
+          "surface": "店内",
+          "reading": "てんない"
+        },
+        {
+          "surface": "でお"
+        },
+        {
+          "surface": "願",
+          "reading": "ねが"
+        },
+        {
+          "surface": "いします。"
+        },
+        {
+          "surface": "全部",
+          "reading": "ぜんぶ"
+        },
+        {
+          "surface": "でいくらですか。"
+        }
+      ],
+      "accepted_variants": [
+        "店内でおねがいします。全部でいくらですか。",
+        "てんないでお願いします。ぜんぶでいくらですか。",
+        "店内でお願いします。全部で幾らですか。"
+      ]
+    },
+    {
+      "id": 9,
+      "role": "person1",
+      "speaker": "Sato",
+      "text": "全部で千五百円です。お支払いは現金ですか。",
+      "translation": "The total is 1,500 yen. Will you pay with cash?",
+      "segments": [
+        {
+          "surface": "全部",
+          "reading": "ぜんぶ"
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "千五百円",
+          "reading": "せんごひゃくえん"
+        },
+        {
+          "surface": "です。お"
+        },
+        {
+          "surface": "支払",
+          "reading": "しはら"
+        },
+        {
+          "surface": "いは"
+        },
+        {
+          "surface": "現金",
+          "reading": "げんきん"
+        },
+        {
+          "surface": "ですか。"
+        }
+      ],
+      "accepted_variants": [
+        "全部で1500円です。お支払いは現金ですか。",
+        "ぜんぶで千五百円です。おしはらいはげんきんですか。",
+        "全部で千五百円です。お支払いは現金でしょうか。"
+      ]
+    },
+    {
+      "id": 10,
+      "role": "person2",
+      "speaker": "Tanaka",
+      "text": "はい、現金で払います。ありがとうございます。",
+      "translation": "Yes, I will pay in cash. Thank you very much.",
+      "segments": [
+        {
+          "surface": "はい、"
+        },
+        {
+          "surface": "現金",
+          "reading": "げんきん"
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "払",
+          "reading": "はら"
+        },
+        {
+          "surface": "います。ありがとうございます。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、げんきんで払います。ありがとうございます。",
+        "はい、現金ではらいます。ありがとうございます。",
+        "はい、現金で支払います。ありがとうございます。"
+      ]
+    }
+  ]
+}

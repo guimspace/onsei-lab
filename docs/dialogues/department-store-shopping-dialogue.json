@@ -1,0 +1,344 @@
+{
+  "schema_version": 3,
+  "topic": "Shopping for clothes at a department store",
+  "translation_language": "en-US",
+  "turns": [
+    {
+      "id": 1,
+      "role": "person1",
+      "speaker": "Suzuki",
+      "text": "いらっしゃいませ。何かお探しですか。",
+      "translation": "Welcome. Are you looking for anything?",
+      "segments": [
+        {
+          "surface": "いらっしゃいませ。"
+        },
+        {
+          "surface": "何",
+          "reading": "なに"
+        },
+        {
+          "surface": "かお"
+        },
+        {
+          "surface": "探",
+          "reading": "さが"
+        },
+        {
+          "surface": "しですか。"
+        }
+      ],
+      "accepted_variants": [
+        "いらっしゃいませ。なにかお探しですか。",
+        "いらっしゃいませ。何かおさがしですか。",
+        "いらっしゃいませ。何かお探しでしょうか。"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "person2",
+      "speaker": "Mori",
+      "text": "はい、シャツを探しています。これはいくらですか。",
+      "translation": "Yes, I am looking for a shirt. How much is this?",
+      "segments": [
+        {
+          "surface": "はい、シャツを"
+        },
+        {
+          "surface": "探",
+          "reading": "さが"
+        },
+        {
+          "surface": "しています。これはいくらですか。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、シャツをさがしています。これはいくらですか。",
+        "はい、シャツを探しています。此れはいくらですか。",
+        "はい、シャツを探しています。これは幾らですか。"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "person1",
+      "speaker": "Suzuki",
+      "text": "それは五千円です。他の色もありますよ。",
+      "translation": "That one is 5,000 yen. We also have other colors.",
+      "segments": [
+        {
+          "surface": "それは"
+        },
+        {
+          "surface": "五千円",
+          "reading": "ごせんえん"
+        },
+        {
+          "surface": "です。"
+        },
+        {
+          "surface": "他",
+          "reading": "ほか"
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "色",
+          "reading": "いろ"
+        },
+        {
+          "surface": "もありますよ。"
+        }
+      ],
+      "accepted_variants": [
+        "それは5000円です。他の色もありますよ。",
+        "其れは五千円です。ほかのいろもありますよ。",
+        "それは五千円です。他の色もあります。"
+      ]
+    },
+    {
+      "id": 4,
+      "role": "person2",
+      "speaker": "Mori",
+      "text": "そうですか。あれは何色ですか。青いシャツですか。",
+      "translation": "I see. What color is that over there? Is it a blue shirt?",
+      "segments": [
+        {
+          "surface": "そうですか。あれは"
+        },
+        {
+          "surface": "何色",
+          "reading": "なにいろ"
+        },
+        {
+          "surface": "ですか。"
+        },
+        {
+          "surface": "青",
+          "reading": "あお"
+        },
+        {
+          "surface": "いシャツですか。"
+        }
+      ],
+      "accepted_variants": [
+        "そうですか。あれはなにいろですか。青いシャツですか。",
+        "そうですか。あれは何色ですか。あおいシャツですか。",
+        "そうですか。彼れは何色ですか。青いシャツですか。"
+      ]
+    },
+    {
+      "id": 5,
+      "role": "person1",
+      "speaker": "Suzuki",
+      "text": "はい、あれは青いシャツです。白いシャツと黒いシャツもあります。",
+      "translation": "Yes, that over there is a blue shirt. We also have white shirts and black shirts.",
+      "segments": [
+        {
+          "surface": "はい、あれは"
+        },
+        {
+          "surface": "青",
+          "reading": "あお"
+        },
+        {
+          "surface": "いシャツです。"
+        },
+        {
+          "surface": "白",
+          "reading": "しろ"
+        },
+        {
+          "surface": "いシャツと"
+        },
+        {
+          "surface": "黒",
+          "reading": "くろ"
+        },
+        {
+          "surface": "いシャツもあります。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、あれはあおいシャツです。しろいシャツとくろいシャツもあります。",
+        "はい、あれは青いシャツです。白いシャツと黒いシャツも有ります。",
+        "はい、あれは青いシャツです。白いシャツと黒いシャツもありますよ。"
+      ]
+    },
+    {
+      "id": 6,
+      "role": "person2",
+      "speaker": "Mori",
+      "text": "その白いシャツがいいですね。サイズはどれがありますか。",
+      "translation": "That white shirt looks nice. Which sizes do you have?",
+      "segments": [
+        {
+          "surface": "その"
+        },
+        {
+          "surface": "白",
+          "reading": "しろ"
+        },
+        {
+          "surface": "いシャツがいいですね。サイズはどれがありますか。"
+        }
+      ],
+      "accepted_variants": [
+        "そのしろいシャツがいいですね。サイズはどれがありますか。",
+        "その白いシャツが良いですね。サイズはどれがありますか。",
+        "その白いシャツがいいですね。サイズはどれが有りますか。"
+      ]
+    },
+    {
+      "id": 7,
+      "role": "person1",
+      "speaker": "Suzuki",
+      "text": "SサイズとMサイズとLサイズがあります。どのサイズがいいですか。",
+      "translation": "We have small, medium, and large sizes. Which size would you like?",
+      "segments": [
+        {
+          "surface": "SサイズとMサイズとLサイズがあります。どのサイズがいいですか。"
+        }
+      ],
+      "accepted_variants": [
+        "エスサイズとエムサイズとエルサイズがあります。どのサイズがいいですか。",
+        "SサイズとMサイズとLサイズがあります。どのサイズが良いですか。",
+        "SサイズとMサイズとLサイズが有ります。どのサイズがいいですか。"
+      ]
+    },
+    {
+      "id": 8,
+      "role": "person2",
+      "speaker": "Mori",
+      "text": "Mサイズをお願いします。すみません、試着してもいいですか。",
+      "translation": "Medium size, please. Excuse me, may I try this on?",
+      "segments": [
+        {
+          "surface": "Mサイズをお"
+        },
+        {
+          "surface": "願",
+          "reading": "ねが"
+        },
+        {
+          "surface": "いします。すみません、"
+        },
+        {
+          "surface": "試着",
+          "reading": "しちゃく"
+        },
+        {
+          "surface": "してもいいですか。"
+        }
+      ],
+      "accepted_variants": [
+        "Mサイズをおねがいします。すみません、しちゃくしてもいいですか。",
+        "エムサイズをお願いします。すみません、試着してもいいですか。",
+        "Mサイズをお願いします。すいません、試着してもいいですか。"
+      ]
+    },
+    {
+      "id": 9,
+      "role": "person1",
+      "speaker": "Suzuki",
+      "text": "はい、どうぞ。試着室はあちらの右にあります。",
+      "translation": "Yes, go ahead. The fitting room is over there on the right.",
+      "segments": [
+        {
+          "surface": "はい、どうぞ。"
+        },
+        {
+          "surface": "試着室",
+          "reading": "しちゃくしつ"
+        },
+        {
+          "surface": "はあちらの"
+        },
+        {
+          "surface": "右",
+          "reading": "みぎ"
+        },
+        {
+          "surface": "にあります。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、どうぞ。しちゃくしつはあちらのみぎにあります。",
+        "はい、どうぞ。試着室はあちらの右に有ります。",
+        "はい、どうぞ。試着室はこちらの右にあります。"
+      ]
+    },
+    {
+      "id": 10,
+      "role": "person2",
+      "speaker": "Mori",
+      "text": "ありがとうございます。少し大きいので、Sサイズも試着してもいいですか。",
+      "translation": "Thank you. Since it is a little big, may I also try on the small size?",
+      "segments": [
+        {
+          "surface": "ありがとうございます。"
+        },
+        {
+          "surface": "少",
+          "reading": "すこ"
+        },
+        {
+          "surface": "し"
+        },
+        {
+          "surface": "大",
+          "reading": "おお"
+        },
+        {
+          "surface": "きいので、Sサイズも"
+        },
+        {
+          "surface": "試着",
+          "reading": "しちゃく"
+        },
+        {
+          "surface": "してもいいですか。"
+        }
+      ],
+      "accepted_variants": [
+        "ありがとうございます。すこしおおきいので、Sサイズもしちゃくしてもいいですか。",
+        "ありがとうございます。少し大きいので、エスサイズも試着してもいいですか。",
+        "ありがとうございます。少し大きいので、Sサイズも試着していいですか。"
+      ]
+    },
+    {
+      "id": 11,
+      "role": "person1",
+      "speaker": "Suzuki",
+      "text": "はい、もちろんです。こちらがSサイズです。",
+      "translation": "Yes, of course. Here is the small size.",
+      "segments": [
+        {
+          "surface": "はい、もちろんです。こちらがSサイズです。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、勿論です。こちらがSサイズです。",
+        "はい、もちろんです。こちらがエスサイズです。",
+        "はい、もちろんです。此方がSサイズです。"
+      ]
+    },
+    {
+      "id": 12,
+      "role": "person2",
+      "speaker": "Mori",
+      "text": "ぴったりです。これにします。ありがとうございます。",
+      "translation": "It fits perfectly. I will take this one. Thank you very much.",
+      "segments": [
+        {
+          "surface": "ぴったりです。これにします。ありがとうございます。"
+        }
+      ],
+      "accepted_variants": [
+        "ぴったりです。此れにします。ありがとうございます。",
+        "ぴったりです。これにします。有難うございます。",
+        "ピッタリです。これにします。ありがとうございます。"
+      ]
+    }
+  ]
+}

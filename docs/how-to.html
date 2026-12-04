@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';"
+  >
+  <meta name="referrer" content="no-referrer">
+  <title>Onsei | How to — Japanese Speech Practice</title>
+  <link rel="stylesheet" href="./css/simple.min.css">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="./index.html" data-i18n="nav.home" data-preserve-ln>Home</a>
+      <a href="./how-to.html" aria-current="page" data-i18n="nav.howTo" data-preserve-ln>How to</a>
+    </nav>
+    <h1>Onsei</h1>
+    <p data-i18n="header.subtitle">Japanese speech practice</p>
+  </header>
+
+  <main>
+    <div role="region" aria-labelledby="speech-heading">
+      <h1 id="speech-heading" data-i18n="howTo.heading">Speech synthesis and recognition</h1>
+
+      <h2 data-i18n="howTo.ttsHeading">Speech synthesis</h2>
+      <p><strong data-i18n="howTo.statusLabel">Status:</strong> <span id="tts-status" data-i18n="howTo.checking">Checking…</span></p>
+      <div id="tts-unavailable-help" hidden>
+        <p data-i18n-rich="howTo.chromeUpdateHelp">
+          Ensure you are running the latest version of Chrome. Select More at the top right, then select Help and then About Google Chrome to check for updates.
+          <a href="https://support.google.com/chrome/answer/95414" target="_blank" rel="noopener noreferrer" data-i18n-slot="link" data-i18n="howTo.updateChromeLink">Update Google Chrome</a>.
+        </p>
+      </div>
+      <p class="notice" data-i18n="howTo.ttsPrivacyNotice">
+        Google Chrome's built-in Google 日本語 voice transmits the Japanese phrase text over an encrypted connection to Google's speech synthesis servers and streams the resulting audio back to your browser. Microphone audio is never transmitted during playback.
+      </p>
+
+      <h2 data-i18n="howTo.sttHeading">Speech recognition</h2>
+      <p><strong data-i18n="howTo.statusLabel">Status:</strong> <span id="stt-status" data-i18n="howTo.checking">Checking…</span></p>
+      <p class="notice" data-i18n="howTo.sttPrivacyNotice">
+        Microphone audio and transcriptions are processed locally on your device.
+      </p>
+
+      <h3 data-i18n="howTo.autoInstallHeading">Automatic install</h3>
+      <button type="button" id="install-stt-btn" hidden data-i18n="howTo.installBtn">Click to install</button>
+      <p id="stt-install-feedback" role="status" aria-live="polite" hidden></p>
+      <div id="stt-unavailable-help" hidden>
+        <p data-i18n-rich="howTo.chromeUpdateHelp">
+          Ensure you are running the latest version of Chrome. Select More at the top right, then select Help and then About Google Chrome to check for updates.
+          <a href="https://support.google.com/chrome/answer/95414" target="_blank" rel="noopener noreferrer" data-i18n-slot="link" data-i18n="howTo.updateChromeLink">Update Google Chrome</a>.
+        </p>
+      </div>
+
+      <h3 data-i18n="howTo.manualInstallHeading">Manual install</h3>
+      <ol>
+        <li data-i18n-rich="howTo.manualStep1">Open <code data-i18n-slot="url">chrome://settings/captions</code> in Google Chrome.</li>
+        <li data-i18n-rich="howTo.manualStep2">Enable <strong data-i18n-slot="setting" data-i18n="howTo.liveCaption">Live Caption</strong>.</li>
+        <li data-i18n-rich="howTo.manualStep3">Click <strong data-i18n-slot="action" data-i18n="howTo.addLanguages">Add languages</strong>.</li>
+        <li data-i18n-rich="howTo.manualStep4">Select Japanese and click <strong data-i18n-slot="action" data-i18n="howTo.addAction">Add</strong>.</li>
+      </ol>
+      <p data-i18n="howTo.manualNote">You can disable Live Caption afterward, the Japanese speech model remains available.</p>
+
+      <h3 data-i18n="howTo.removalHeading">Removal</h3>
+      <p data-i18n-rich="howTo.removalBody">
+        To remove the Japanese speech model, open <code data-i18n-slot="url">chrome://settings/captions</code> in Google Chrome and remove <strong data-i18n-slot="lang" data-i18n="howTo.japaneseLang">Japanese</strong> under <strong data-i18n-slot="setting" data-i18n="howTo.liveCaption">Live Caption</strong>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-bar">
+      <span class="footer-version">v0.1.0</span>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <nav id="lang-switcher" class="lang-switcher" aria-label="Language">
+        <ul class="lang-list">
+          <li><a href="?ln=en" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="?ln=pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+        </ul>
+      </nav>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a class="footer-git" href="https://github.com/guimspace/onsei-lab" target="_blank" rel="noopener noreferrer">git</a>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a class="footer-license" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer license">
+        <img class="footer-license-icon" src="./icons/cc-by-nc.svg" alt="" width="65" height="20">
+        <span>CC BY-NC 4.0</span>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/security.js"></script>
+  <script type="module" src="./js/how-to.js"></script>
+</body>
+</html>

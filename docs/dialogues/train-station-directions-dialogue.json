@@ -1,0 +1,431 @@
+{
+  "schema_version": 3,
+  "topic": "Asking for directions to the train station",
+  "translation_language": "en-US",
+  "turns": [
+    {
+      "id": 1,
+      "role": "person1",
+      "speaker": "Kenji",
+      "text": "すみません。駅までどうやって行きますか。",
+      "translation": "Excuse me. How do I get to the train station?",
+      "segments": [
+        {
+          "surface": "すみません。"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき"
+        },
+        {
+          "surface": "までどうやって"
+        },
+        {
+          "surface": "行",
+          "reading": "い"
+        },
+        {
+          "surface": "きますか。"
+        }
+      ],
+      "accepted_variants": [
+        "すみません。えきまでどうやって行きますか。",
+        "すみません。駅までどうやっていきますか。",
+        "すいません。駅までどうやって行きますか。"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "person2",
+      "speaker": "Yamada",
+      "text": "駅ですね。まず、この道をまっすぐ行ってください。",
+      "translation": "The station, right? First, please go straight down this road.",
+      "segments": [
+        {
+          "surface": "駅",
+          "reading": "えき"
+        },
+        {
+          "surface": "ですね。まず、この"
+        },
+        {
+          "surface": "道",
+          "reading": "みち"
+        },
+        {
+          "surface": "をまっすぐ"
+        },
+        {
+          "surface": "行",
+          "reading": "い"
+        },
+        {
+          "surface": "ってください。"
+        }
+      ],
+      "accepted_variants": [
+        "えきですね。まず、この道をまっすぐ行ってください。",
+        "駅ですね。まず、このみちをまっすぐいってください。",
+        "駅ですね。まず、この道を真っ直ぐ行ってください。"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "person1",
+      "speaker": "Kenji",
+      "text": "はい、この道をまっすぐですね。どのくらい歩きますか。",
+      "translation": "Yes, straight down this road. About how long does it take to walk?",
+      "segments": [
+        {
+          "surface": "はい、この"
+        },
+        {
+          "surface": "道",
+          "reading": "みち"
+        },
+        {
+          "surface": "をまっすぐですね。どのくらい"
+        },
+        {
+          "surface": "歩",
+          "reading": "ある"
+        },
+        {
+          "surface": "きますか。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、このみちをまっすぐですね。どのくらい歩きますか。",
+        "はい、この道を真っ直ぐですね。どのくらい歩きますか。",
+        "はい、この道をまっすぐですね。どのくらいあるきますか。"
+      ]
+    },
+    {
+      "id": 4,
+      "role": "person2",
+      "speaker": "Yamada",
+      "text": "三分くらい歩くと、大きい交差点があります。そこを右に曲がってください。",
+      "translation": "After walking for about three minutes, there is a big intersection. Please turn right there.",
+      "segments": [
+        {
+          "surface": "三分",
+          "reading": "さんぷん"
+        },
+        {
+          "surface": "くらい"
+        },
+        {
+          "surface": "歩",
+          "reading": "ある"
+        },
+        {
+          "surface": "くと、"
+        },
+        {
+          "surface": "大",
+          "reading": "おお"
+        },
+        {
+          "surface": "きい"
+        },
+        {
+          "surface": "交差点",
+          "reading": "こうさてん"
+        },
+        {
+          "surface": "があります。そこを"
+        },
+        {
+          "surface": "右",
+          "reading": "みぎ"
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "曲",
+          "reading": "ま"
+        },
+        {
+          "surface": "がってください。"
+        }
+      ],
+      "accepted_variants": [
+        "3分くらい歩くと、大きい交差点があります。そこを右に曲がってください。",
+        "三分くらいあるくと、おおきいこうさてんがあります。そこをみぎにまがってください。",
+        "三分くらい歩くと、大きい交差点があります。そこを右にまがってください。"
+      ]
+    },
+    {
+      "id": 5,
+      "role": "person1",
+      "speaker": "Kenji",
+      "text": "交差点を右ですね。そのあと、左にも曲がりますか。",
+      "translation": "Right at the intersection, got it. After that, do I also turn left?",
+      "segments": [
+        {
+          "surface": "交差点",
+          "reading": "こうさてん"
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "右",
+          "reading": "みぎ"
+        },
+        {
+          "surface": "ですね。そのあと、"
+        },
+        {
+          "surface": "左",
+          "reading": "ひだり"
+        },
+        {
+          "surface": "にも"
+        },
+        {
+          "surface": "曲",
+          "reading": "ま"
+        },
+        {
+          "surface": "がりますか。"
+        }
+      ],
+      "accepted_variants": [
+        "こうさてんをみぎですね。そのあと、ひだりにもまがりますか。",
+        "交差点を右ですね。その後、左にも曲がりますか。",
+        "交差点を右ですね。そのあと、左にもまがりますか。"
+      ]
+    },
+    {
+      "id": 6,
+      "role": "person2",
+      "speaker": "Yamada",
+      "text": "はい、次の角を左に曲がってください。右に郵便局が見えます。",
+      "translation": "Yes, please turn left at the next corner. You will see a post office on the right.",
+      "segments": [
+        {
+          "surface": "はい、"
+        },
+        {
+          "surface": "次",
+          "reading": "つぎ"
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "角",
+          "reading": "かど"
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "左",
+          "reading": "ひだり"
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "曲",
+          "reading": "ま"
+        },
+        {
+          "surface": "がってください。"
+        },
+        {
+          "surface": "右",
+          "reading": "みぎ"
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "郵便局",
+          "reading": "ゆうびんきょく"
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "見",
+          "reading": "み"
+        },
+        {
+          "surface": "えます。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、つぎのかどをひだりにまがってください。みぎにゆうびんきょくがみえます。",
+        "はい、次の角を左に曲がってください。右に郵便局がみえます。",
+        "はい、次の角を左にまがってください。右に郵便局が見えます。"
+      ]
+    },
+    {
+      "id": 7,
+      "role": "person1",
+      "speaker": "Kenji",
+      "text": "分かりました。駅はその郵便局の近くにありますか。",
+      "translation": "Understood. Is the station near that post office?",
+      "segments": [
+        {
+          "surface": "分",
+          "reading": "わ"
+        },
+        {
+          "surface": "かりました。"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき"
+        },
+        {
+          "surface": "はその"
+        },
+        {
+          "surface": "郵便局",
+          "reading": "ゆうびんきょく"
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "近",
+          "reading": "ちか"
+        },
+        {
+          "surface": "くにありますか。"
+        }
+      ],
+      "accepted_variants": [
+        "わかりました。えきはそのゆうびんきょくのちかくにありますか。",
+        "分かりました。駅はその郵便局のちかくにありますか。",
+        "わかりました。駅はその郵便局の近くにありますか。"
+      ]
+    },
+    {
+      "id": 8,
+      "role": "person2",
+      "speaker": "Yamada",
+      "text": "はい、すぐ近くですよ。郵便局の隣に大きいスーパーがあって、その前が駅です。",
+      "translation": "Yes, it is very close. There is a big supermarket next to the post office, and the station is in front of it.",
+      "segments": [
+        {
+          "surface": "はい、すぐ"
+        },
+        {
+          "surface": "近",
+          "reading": "ちか"
+        },
+        {
+          "surface": "くですよ。"
+        },
+        {
+          "surface": "郵便局",
+          "reading": "ゆうびんきょく"
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "隣",
+          "reading": "となり"
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "大",
+          "reading": "おお"
+        },
+        {
+          "surface": "きいスーパーがあって、その"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ"
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき"
+        },
+        {
+          "surface": "です。"
+        }
+      ],
+      "accepted_variants": [
+        "はい、すぐちかくですよ。ゆうびんきょくのとなりに大きいスーパーがあって、そのまえがえきです。",
+        "はい、すぐ近くですよ。郵便局のとなりに大きいスーパーがあって、その前が駅です。",
+        "はい、すぐ近くですよ。郵便局の隣におおきいスーパーがあって、その前が駅です。"
+      ]
+    },
+    {
+      "id": 9,
+      "role": "person1",
+      "speaker": "Kenji",
+      "text": "よく分かりました。とても親切にありがとうございます。",
+      "translation": "I understand clearly. Thank you very much for being so kind.",
+      "segments": [
+        {
+          "surface": "よく"
+        },
+        {
+          "surface": "分",
+          "reading": "わ"
+        },
+        {
+          "surface": "かりました。とても"
+        },
+        {
+          "surface": "親切",
+          "reading": "しんせつ"
+        },
+        {
+          "surface": "にありがとうございます。"
+        }
+      ],
+      "accepted_variants": [
+        "よくわかりました。とてもしんせつにありがとうございます。",
+        "よくわかりました。とても親切にありがとうございます。",
+        "よく分かりました。とてもしんせつにありがとうございます。"
+      ]
+    },
+    {
+      "id": 10,
+      "role": "person2",
+      "speaker": "Yamada",
+      "text": "いいえ、どういたしまして。気をつけて行ってください。",
+      "translation": "No, you are welcome. Please take care on your way.",
+      "segments": [
+        {
+          "surface": "いいえ、どういたしまして。"
+        },
+        {
+          "surface": "気",
+          "reading": "き"
+        },
+        {
+          "surface": "をつけて"
+        },
+        {
+          "surface": "行",
+          "reading": "い"
+        },
+        {
+          "surface": "ってください。"
+        }
+      ],
+      "accepted_variants": [
+        "いいえ、どういたしまして。きをつけていってください。",
+        "いいえ、どういたしまして。気をつけていってください。",
+        "いいえ、どういたしまして。気をつけて行って下さい。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "homeTitle": "Onsei | Home — Japanese Speech Practice",
+    "howToTitle": "Onsei | How to — Japanese Speech Practice",
+    "switcherLabel": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "howTo": "How to"
+  },
+  "header": {
+    "subtitle": "Japanese speech practice"
+  },
+  "notices": {
+    "ttsUnavailable": "Speech synthesis is not available. See {link} for instructions.",
+    "sttUnavailable": "Speech recognition is not available. See {link} for instructions."
+  },
+  "practice": {
+    "heading": "Speech Practice",
+    "selectScenario": "Select Scenario",
+    "settings": "Settings",
+    "showFurigana": "Show furigana",
+    "enableAutoSpeak": "Enable auto-speak",
+    "speechRate": "Speech rate",
+    "dialogueLabel": "Speech",
+    "uploadDialogueOption": "Upload dialogue…",
+    "uploadedDialogueLabel": "{topic} (Uploaded)",
+    "roleLabel": "Role",
+    "playScript": "Play script",
+    "stopScript": "Stop script",
+    "stopScriptAria": "Stop script playback",
+    "dialogueMeta": "Translation: {language} | Turns: {count}",
+    "playTurnAria": "Play pronunciation for turn {id}",
+    "stopTurnAria": "Stop audio for turn {id}",
+    "speakTurnAria": "Speak turn {id}",
+    "stopSpeakTurnAria": "Stop listening for turn {id}",
+    "showTranslationAria": "Show translation for turn {id}",
+    "hideTranslationAria": "Hide translation for turn {id}"
+  },
+  "errors": {
+    "micBlocked": "Microphone permission is blocked. Allow microphone access in Chrome site settings to enable auto-speak.",
+    "micRequired": "Microphone permission is required to enable auto-speak.",
+    "dialogueNotFound": "Selected speech could not be found.",
+    "uploadDialogueFailed": "Could not load the dialogue.",
+    "validationFailed": "Validation failed: {message}",
+    "loadFailed": "Failed to load speech: {message}",
+    "ttsUnavailable": "Speech synthesis is not available.",
+    "ttsError": "Speech synthesis error: {error}",
+    "sttUnavailable": "Speech recognition is not available.",
+    "sttCheckFailed": "Could not check speech recognition: {message}",
+    "sttAutoInstallUnavailable": "Automatic installation is not available in this browser. Follow the manual instructions below.",
+    "sttInstallIncomplete": "Installation did not finish. Follow the manual instructions below, then refresh this page.",
+    "sttInstallFailed": "Installation failed: {message}",
+    "sttInitFailed": "Could not initialize speech recognition: {message}",
+    "sttLocalRequired": "On-device speech recognition is required. Capture was cancelled.",
+    "sttError": "Speech recognition error: {detail}",
+    "sttMicStartFailed": "Could not start microphone capture: {message}",
+    "unknown": "unknown"
+  },
+  "howTo": {
+    "heading": "Speech synthesis and recognition",
+    "ttsHeading": "Speech synthesis",
+    "sttHeading": "Speech recognition",
+    "statusLabel": "Status:",
+    "checking": "Checking…",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "chromeUpdateHelp": "Ensure you are running the latest version of Chrome. Select More at the top right, then select Help and then About Google Chrome to check for updates. {link}.",
+    "updateChromeLink": "Update Google Chrome",
+    "ttsPrivacyNotice": "Google Chrome's built-in Google 日本語 voice transmits the Japanese phrase text over an encrypted connection to Google's speech synthesis servers and streams the resulting audio back to your browser. Microphone audio is never transmitted during playback.",
+    "sttPrivacyNotice": "Microphone audio and transcriptions are processed locally on your device.",
+    "autoInstallHeading": "Automatic install",
+    "installBtn": "Click to install",
+    "installingBtn": "Installing...",
+    "sttInstalled": "Japanese speech recognition is installed.",
+    "sttReady": "Japanese speech recognition is ready.",
+    "manualInstallHeading": "Manual install",
+    "manualStep1": "Open {url} in Google Chrome.",
+    "manualStep2": "Enable {setting}.",
+    "manualStep3": "Click {action}.",
+    "manualStep4": "Select Japanese and click {action}.",
+    "manualNote": "You can disable Live Caption afterward, the Japanese speech model remains available.",
+    "removalHeading": "Removal",
+    "removalBody": "To remove the Japanese speech model, open {url} in Google Chrome and remove {lang} under {setting}.",
+    "liveCaption": "Live Caption",
+    "addLanguages": "Add languages",
+    "addAction": "Add",
+    "japaneseLang": "Japanese"
+  }
+}

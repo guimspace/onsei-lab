@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';"
+  >
+  <meta name="referrer" content="no-referrer">
+  <title>Onsei | Home — Japanese Speech Practice</title>
+  <link rel="stylesheet" href="./css/simple.min.css">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="./index.html" aria-current="page" data-i18n="nav.home" data-preserve-ln>Home</a>
+      <a href="./how-to.html" data-i18n="nav.howTo" data-preserve-ln>How to</a>
+    </nav>
+    <h1>Onsei</h1>
+    <p data-i18n="header.subtitle">Japanese speech practice</p>
+  </header>
+
+  <main>
+    <p id="tts-unavailable-notice" class="notice" role="status" hidden data-i18n-rich="notices.ttsUnavailable">
+      Speech synthesis is not available. See <a href="./how-to.html" data-i18n-slot="link" data-i18n="nav.howTo" data-preserve-ln>How to</a> for instructions.
+    </p>
+    <p id="stt-unavailable-notice" class="notice" role="status" hidden data-i18n-rich="notices.sttUnavailable">
+      Speech recognition is not available. See <a href="./how-to.html" data-i18n-slot="link" data-i18n="nav.howTo" data-preserve-ln>How to</a> for instructions.
+    </p>
+
+    <div role="region" aria-labelledby="upload-heading">
+      <h1 id="upload-heading" data-i18n="practice.heading">Speech Practice</h1>
+      <h2 data-i18n="practice.selectScenario">Select Scenario</h2>
+      <div class="picker-grid">
+        <label for="dialogue-select" data-i18n="practice.dialogueLabel">Speech</label>
+        <select id="dialogue-select" autocomplete="off"></select>
+        <label for="role-select" data-i18n="practice.roleLabel">Role</label>
+        <select id="role-select" autocomplete="off"></select>
+      </div>
+      <input
+        type="file"
+        id="dialogue-file-input"
+        accept=".json,application/json"
+        autocomplete="off"
+        hidden
+      >
+
+      <h3 data-i18n="practice.settings">Settings</h3>
+      <p class="display-controls">
+        <label class="control-option">
+          <input type="checkbox" id="toggle-furigana" checked autocomplete="off">
+          <span data-i18n="practice.showFurigana">Show furigana</span>
+        </label>
+        <label class="control-option">
+          <input type="checkbox" id="toggle-auto-speak" autocomplete="off">
+          <span data-i18n="practice.enableAutoSpeak">Enable auto-speak</span>
+        </label>
+        <label class="control-option">
+          <span data-i18n="practice.speechRate">Speech rate</span>
+          <input
+            type="range"
+            id="speech-rate"
+            min="0.7"
+            max="1.2"
+            step="0.01"
+            value="0.9"
+            autocomplete="off"
+          >
+        </label>
+      </p>
+
+      <p id="error-banner" class="notice" role="alert" hidden></p>
+      <p id="upload-error-notice" class="notice" role="alert" hidden data-i18n="errors.uploadDialogueFailed">
+        Could not load the dialogue.
+      </p>
+    </div>
+
+    <div id="dialogue-section" role="region" aria-labelledby="dialogue-topic" hidden>
+      <h2 id="dialogue-topic"></h2>
+      <div class="dialogue-meta-bar">
+        <p id="dialogue-meta"></p>
+        <button type="button" id="play-dialogue-btn" aria-pressed="false" disabled data-i18n="practice.playScript">Play script</button>
+      </div>
+      <div id="dialogue-list"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-bar">
+      <span class="footer-version">v0.1.0</span>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <nav id="lang-switcher" class="lang-switcher" aria-label="Language">
+        <ul class="lang-list">
+          <li><a href="?ln=en" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="?ln=pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+        </ul>
+      </nav>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a class="footer-git" href="https://github.com/guimspace/onsei-lab" target="_blank" rel="noopener noreferrer">git</a>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a class="footer-license" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer license">
+        <img class="footer-license-icon" src="./icons/cc-by-nc.svg" alt="" width="65" height="20">
+        <span>CC BY-NC 4.0</span>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/security.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+{
+  "schema_version": 3,
+  "topic": "First day workplace introduction",
+  "translation_language": "en-US",
+  "turns": [
+    {
+      "id": 1,
+      "role": "person1",
+      "speaker": "Tanaka",
+      "text": "おはようございます。新しい社員ですか。",
+      "translation": "Good morning. Are you a new employee?",
+      "segments": [
+        { "surface": "おはようございます。" },
+        { "surface": "新", "reading": "あたら" },
+        { "surface": "しい" },
+        { "surface": "社員", "reading": "しゃいん" },
+        { "surface": "ですか。" }
+      ],
+      "accepted_variants": [
+        "お早うございます。新しい社員ですか。",
+        "おはようございます。あたらしい社員ですか。"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "person2",
+      "speaker": "Tadashi",
+      "text": "はい、おはようございます。",
+      "translation": "Yes, good morning.",
+      "segments": [
+        { "surface": "はい、おはようございます。" }
+      ],
+      "accepted_variants": [
+        "はい、お早うございます。"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "person1",
+      "speaker": "Tanaka",
+      "text": "はじめまして。私は田中です。お名前は何ですか。",
+      "translation": "Nice to meet you. I am Tanaka. What is your name?",
+      "segments": [
+        { "surface": "はじめまして。" },
+        { "surface": "私", "reading": "わたし" },
+        { "surface": "は" },
+        { "surface": "田中", "reading": "たなか" },
+        { "surface": "です。お" },
+        { "surface": "名前", "reading": "なまえ" },
+        { "surface": "は" },
+        { "surface": "何", "reading": "なん" },
+        { "surface": "ですか。" }
+      ],
+      "accepted_variants": [
+        "初めまして。私は田中です。お名前は何ですか。"
+      ]
+    },
+    {
+      "id": 4,
+      "role": "person2",
+      "speaker": "Tadashi",
+      "text": "はじめまして、ただしです。",
+      "translation": "Nice to meet you, I am Tadashi.",
+      "segments": [
+        { "surface": "はじめまして、ただしです。" }
+      ],
+      "accepted_variants": [
+        "初めまして、ただしです。",
+        "初めまして、但しです。",
+        "はじめまして、但しです。",
+        "はじめまして、正です。",
+        "はじめまして、忠です。"
+      ]
+    },
+    {
+      "id": 5,
+      "role": "person1",
+      "speaker": "Tanaka",
+      "text": "ただしさんですね。どちらの部署ですか。",
+      "translation": "Tadashi, right? Which department are you in?",
+      "segments": [
+        { "surface": "ただしさんですね。どちらの" },
+        { "surface": "部署", "reading": "ぶしょ" },
+        { "surface": "ですか。" }
+      ],
+      "accepted_variants": [
+        "但しさんですね。どちらの部署ですか。",
+        "正さんですね。どちらの部署ですか。"
+      ]
+    },
+    {
+      "id": 6,
+      "role": "person2",
+      "speaker": "Tadashi",
+      "text": "今日から営業部で働きます。",
+      "translation": "I start working in the sales department today.",
+      "segments": [
+        { "surface": "今日", "reading": "きょう" },
+        { "surface": "から" },
+        { "surface": "営業部", "reading": "えいぎょうぶ" },
+        { "surface": "で" },
+        { "surface": "働", "reading": "はたら" },
+        { "surface": "きます。" }
+      ],
+      "accepted_variants": [
+        "きょうから営業部で働きます。",
+        "今日から営業部ではたらきます。"
+      ]
+    },
+    {
+      "id": 7,
+      "role": "person1",
+      "speaker": "Tanaka",
+      "text": "そうですか。私も営業部です。席はあちらです。",
+      "translation": "I see. I am in the sales department too. Your desk is over there.",
+      "segments": [
+        { "surface": "そうですか。" },
+        { "surface": "私", "reading": "わたし" },
+        { "surface": "も" },
+        { "surface": "営業部", "reading": "えいぎょうぶ" },
+        { "surface": "です。" },
+        { "surface": "席", "reading": "せき" },
+        { "surface": "はあちらです。" }
+      ],
+      "accepted_variants": []
+    },
+    {
+      "id": 8,
+      "role": "person2",
+      "speaker": "Tadashi",
+      "text": "ありがとうございます。",
+      "translation": "Thank you very much.",
+      "segments": [
+        { "surface": "ありがとうございます。" }
+      ],
+      "accepted_variants": [
+        "有難うございます。",
+        "ありがとう御座います。"
+      ]
+    },
+    {
+      "id": 9,
+      "role": "person1",
+      "speaker": "Tanaka",
+      "text": "コーヒーを飲みますか。",
+      "translation": "Would you like some coffee?",
+      "segments": [
+        { "surface": "コーヒーを" },
+        { "surface": "飲", "reading": "の" },
+        { "surface": "みますか。" }
+      ],
+      "accepted_variants": [
+        "コーヒーをのみますか。"
+      ]
+    },
+    {
+      "id": 10,
+      "role": "person2",
+      "speaker": "Tadashi",
+      "text": "はい、お願いします。",
+      "translation": "Yes, please.",
+      "segments": [
+        { "surface": "はい、お" },
+        { "surface": "願", "reading": "ねが" },
+        { "surface": "いします。" }
+      ],
+      "accepted_variants": [
+        "はい、おねがいします。"
+      ]
+    },
+    {
+      "id": 11,
+      "role": "person1",
+      "speaker": "Tanaka",
+      "text": "どうぞ。これからよろしくお願いします。",
+      "translation": "Here you go. I look forward to working with you.",
+      "segments": [
+        { "surface": "どうぞ。これからよろしくお" },
+        { "surface": "願", "reading": "ねが" },
+        { "surface": "いします。" }
+      ],
+      "accepted_variants": [
+        "どうぞ。これから宜しくお願いします。",
+        "どうぞ。これからよろしくおねがいします。"
+      ]
+    },
+    {
+      "id": 12,
+      "role": "person2",
+      "speaker": "Tadashi",
+      "text": "こちらこそ、よろしくお願いします。",
+      "translation": "Likewise, I look forward to working with you.",
+      "segments": [
+        { "surface": "こちらこそ、よろしくお" },
+        { "surface": "願", "reading": "ねが" },
+        { "surface": "いします。" }
+      ],
+      "accepted_variants": [
+        "こちらこそ、宜しくお願いします。",
+        "こちらこそ、よろしくおねがいします。"
+      ]
+    }
+  ]
+}

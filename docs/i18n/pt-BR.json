@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "homeTitle": "Onsei | Início — Prática de Pronúncia em Japonês",
+    "howToTitle": "Onsei | Como usar — Prática de Pronúncia em Japonês",
+    "switcherLabel": "Idioma"
+  },
+  "nav": {
+    "home": "Início",
+    "howTo": "Como usar"
+  },
+  "header": {
+    "subtitle": "Prática de pronúncia em japonês"
+  },
+  "notices": {
+    "ttsUnavailable": "A síntese de fala não está disponível. Consulte {link} para ver as instruções.",
+    "sttUnavailable": "O reconhecimento de fala não está disponível. Consulte {link} para ver as instruções."
+  },
+  "practice": {
+    "heading": "Prática de Pronúncia",
+    "selectScenario": "Selecionar cenário",
+    "settings": "Configurações",
+    "showFurigana": "Mostrar furigana",
+    "enableAutoSpeak": "Ativar fala automática",
+    "speechRate": "Velocidade da fala",
+    "dialogueLabel": "Pronúncia",
+    "uploadDialogueOption": "Carregar diálogo…",
+    "uploadedDialogueLabel": "{topic} (Carregado)",
+    "roleLabel": "Papel",
+    "playScript": "Reproduzir roteiro",
+    "stopScript": "Parar roteiro",
+    "stopScriptAria": "Parar reprodução do roteiro",
+    "dialogueMeta": "Tradução: {language} | Falas: {count}",
+    "playTurnAria": "Reproduzir pronúncia da fala {id}",
+    "stopTurnAria": "Parar áudio da fala {id}",
+    "speakTurnAria": "Pronunciar fala {id}",
+    "stopSpeakTurnAria": "Parar escuta da fala {id}",
+    "showTranslationAria": "Mostrar tradução da fala {id}",
+    "hideTranslationAria": "Ocultar tradução da fala {id}"
+  },
+  "errors": {
+    "micBlocked": "A permissão do microfone está bloqueada. Permita o acesso ao microfone nas configurações do site no Chrome para ativar a fala automática.",
+    "micRequired": "A permissão do microfone é necessária para ativar a fala automática.",
+    "dialogueNotFound": "Não foi possível encontrar a pronúncia selecionada.",
+    "uploadDialogueFailed": "Não foi possível carregar o diálogo.",
+    "validationFailed": "Falha na validação: {message}",
+    "loadFailed": "Falha ao carregar a pronúncia: {message}",
+    "ttsUnavailable": "A síntese de fala não está disponível.",
+    "ttsError": "Erro na síntese de fala: {error}",
+    "sttUnavailable": "O reconhecimento de fala não está disponível.",
+    "sttCheckFailed": "Não foi possível verificar o reconhecimento de fala: {message}",
+    "sttAutoInstallUnavailable": "A instalação automática não está disponível neste navegador. Siga as instruções manuais abaixo.",
+    "sttInstallIncomplete": "A instalação não foi concluída. Siga as instruções manuais abaixo e atualize esta página.",
+    "sttInstallFailed": "Falha na instalação: {message}",
+    "sttInitFailed": "Não foi possível inicializar o reconhecimento de fala: {message}",
+    "sttLocalRequired": "O reconhecimento de fala no dispositivo é obrigatório. A captura foi cancelada.",
+    "sttError": "Erro no reconhecimento de fala: {detail}",
+    "sttMicStartFailed": "Não foi possível iniciar a captura do microfone: {message}",
+    "unknown": "desconhecido"
+  },
+  "howTo": {
+    "heading": "Síntese e reconhecimento de fala",
+    "ttsHeading": "Síntese de fala",
+    "sttHeading": "Reconhecimento de fala",
+    "statusLabel": "Status:",
+    "checking": "Verificando…",
+    "available": "Disponível",
+    "unavailable": "Indisponível",
+    "chromeUpdateHelp": "Certifique-se de estar usando a versão mais recente do Chrome. Selecione Mais no canto superior direito, depois Ajuda e Sobre o Google Chrome para verificar atualizações. {link}.",
+    "updateChromeLink": "Atualizar o Google Chrome",
+    "ttsPrivacyNotice": "A voz integrada Google 日本語 do Google Chrome transmite o texto da frase em japonês por uma conexão criptografada para os servidores de síntese de fala do Google e envia o áudio resultante de volta ao seu navegador. O áudio do microfone nunca é transmitido durante a reprodução.",
+    "sttPrivacyNotice": "O áudio do microfone e as transcrições são processados localmente no seu dispositivo.",
+    "autoInstallHeading": "Instalação automática",
+    "installBtn": "Clique para instalar",
+    "installingBtn": "Instalando...",
+    "sttInstalled": "O reconhecimento de fala em japonês está instalado.",
+    "sttReady": "O reconhecimento de fala em japonês está pronto.",
+    "manualInstallHeading": "Instalação manual",
+    "manualStep1": "Abra {url} no Google Chrome.",
+    "manualStep2": "Ative {setting}.",
+    "manualStep3": "Clique em {action}.",
+    "manualStep4": "Selecione Japonês e clique em {action}.",
+    "manualNote": "Você pode desativar a Legenda instantânea depois; o modelo de fala em japonês continuará disponível.",
+    "removalHeading": "Remoção",
+    "removalBody": "Para remover o modelo de fala em japonês, abra {url} no Google Chrome e remova {lang} em {setting}.",
+    "liveCaption": "Legenda instantânea",
+    "addLanguages": "Adicionar idiomas",
+    "addAction": "Adicionar",
+    "japaneseLang": "Japonês"
+  }
+}
